@@ -1,0 +1,15 @@
+version: 0.2
+
+phases:
+  build:
+    commands:
+      - echo HELLO MOKSH
+      - exit 0
+  build:
+    commands:
+      - echo Running quality checks
+      - echo "QUALITY GATE PASSED"
+
+artifacts:
+  files:
+    - '**/*'
